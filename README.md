@@ -1,8 +1,8 @@
-# NOVA A/L · Living Earth
+# [NOVA A/L](https://github.com/gamithachathuranana6-sys/NOVA-AL)
 
-**Study planner for Sri Lankan A/L students • Windows x64 • Version 8.4**
+**Living Earth • Study planner for Sri Lankan A/L students • Windows x64 • Version 8.4**
 
-[**Download for Windows x64**](https://github.com/gamithachathuranana6-sys/nova-al-living-earth/releases/latest/download/NOVA_Living_Earth.exe) · [Preview video (44 seconds)](https://github.com/gamithachathuranana6-sys/nova-al-living-earth/releases/latest/download/NOVA_Living_Earth.mp4) · [Release notes and checksums](https://github.com/gamithachathuranana6-sys/nova-al-living-earth/releases/latest)
+[**Download for Windows x64**](https://github.com/gamithachathuranana6-sys/NOVA-AL/releases/latest/download/NOVA_Living_Earth.exe) · [Preview video (44 seconds)](https://github.com/gamithachathuranana6-sys/NOVA-AL/releases/latest/download/NOVA_Living_Earth.mp4) · [Release notes and checksums](https://github.com/gamithachathuranana6-sys/NOVA-AL/releases/latest)
 
 ![The first sunlight across the water in NOVA's Alpine Lake scene](sunrise.jpg)
 
@@ -10,7 +10,7 @@ Plan a week of Combined Maths, Physics and Chemistry. Start a focus session, rec
 
 ## Get started
 
-1. Open [Releases](https://github.com/gamithachathuranana6-sys/nova-al-living-earth/releases/latest) and download **NOVA_Living_Earth.exe** and **SHA256SUMS.txt** from the same release. The repository archive contains documentation and images.
+1. Open [Releases](https://github.com/gamithachathuranana6-sys/NOVA-AL/releases/latest) and download **NOVA_Living_Earth.exe** and **SHA256SUMS.txt** from the same release. The repository archive contains documentation and images.
 2. Use a Windows x64 PC with a current Edge or Chrome browser. The executable is unsigned and has not been tested on Windows hardware. Verify the file hash before opening. Follow your device’s security guidance.
 3. Run the executable. The launcher opens NOVA locally. Use the same browser profile each time and keep the launcher open while studying.
 4. Open **Weekly Planner**, add a task, then use **Focus Timer** to start your first session.
