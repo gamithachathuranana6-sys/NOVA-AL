@@ -1,16 +1,24 @@
 # [NOVA A/L](https://github.com/gamithachathuranana6-sys/NOVA-AL)
 
-**Living Earth • Study planner for Sri Lankan A/L students • Windows x64 • Version 8.4**
+**Starlight Isle • Study planner for Sri Lankan A/L students • Windows x64 • Version 8.4**
 
-[**Download for Windows x64**](https://github.com/gamithachathuranana6-sys/NOVA-AL/releases/latest/download/NOVA_Living_Earth.exe) · [Preview video (44 seconds)](https://github.com/gamithachathuranana6-sys/NOVA-AL/releases/latest/download/NOVA_Living_Earth.mp4) · [Release notes and checksums](https://github.com/gamithachathuranana6-sys/NOVA-AL/releases/latest)
+[**Download for Windows x64**](https://github.com/gamithachathuranana6-sys/NOVA-AL/releases/latest/download/NOVA_Living_Earth.exe) · [Alpine Lake video (44 seconds)](https://github.com/gamithachathuranana6-sys/NOVA-AL/releases/latest/download/NOVA_Living_Earth.mp4) · [Release notes and checksums](https://github.com/gamithachathuranana6-sys/NOVA-AL/releases/latest)
 
 ![The first sunlight across the water in NOVA's Alpine Lake scene](sunrise.jpg)
 
 Plan a week of Combined Maths, Physics and Chemistry. Start a focus session, record the paper you worked on and put missed questions back on your revision schedule. NOVA keeps this work on your device.
 
+## Starlight Isle
+
+[Watch the 20-second preview](https://youtube.com/shorts/5ACo49-H_GU)
+
+Open the **Liquid Glass Pro** dashboard and look for **Lake signal**. Save study time for Combined Maths, Physics and Chemistry using **Focus Timer** or **Log Offline Study**. Existing entries count, even across different days. No seven-day streak is required.
+
+When all three stars light up, choose **Trace the stars**. Tap the stars in any order and watch the water. The golden beacon opens a seven-day chart. Choose a date to see how much time you spent on each subject.
+
 ## Get started
 
-1. Open [Releases](https://github.com/gamithachathuranana6-sys/NOVA-AL/releases/latest) and download **NOVA_Living_Earth.exe** and **SHA256SUMS.txt** from the same release. The repository archive contains documentation and images.
+1. Open [Releases](https://github.com/gamithachathuranana6-sys/NOVA-AL/releases/latest) and download **NOVA_Living_Earth.exe** and **SHA256SUMS.txt** from the same release. The filename stays the same for existing download links. The repository archive contains documentation and images.
 2. Use a Windows x64 PC with a current Edge or Chrome browser. The executable is unsigned and has not been tested on Windows hardware. Verify the file hash before opening. Follow your device’s security guidance.
 3. Run the executable. The launcher opens NOVA locally. Use the same browser profile each time and keep the launcher open while studying.
 4. Open **Weekly Planner**, add a task, then use **Focus Timer** to start your first session.
@@ -21,7 +29,9 @@ To print the download's SHA-256 digest, run this in PowerShell in the download f
 Get-FileHash .\NOVA_Living_Earth.exe -Algorithm SHA256
 ```
 
-**Upgrading from Liquid Glass Pro, Alpine Light or Living Sky** — Save an encrypted backup with Vault files in the old version if available. Otherwise export JSON and keep the original attachments separately. Close the older app and launcher. Start Living Earth with the same Windows account, browser and profile. Confirm your records and open an attachment. If the workspace looks empty, check the profile first. Keep the original backup.
+### Upgrading from Living Earth or an earlier build
+
+Save an encrypted backup with Vault files in the old version if available. Otherwise export JSON and keep the original attachments separately. Close the older app and launcher. Run the newly downloaded executable with the same Windows account, browser and profile. Check that the browser tab says **Starlight Isle**. Allow the first launch to finish updating the offline cache before closing it. Confirm your records and open an attachment. If the workspace looks empty, check the profile first. Keep the original backup.
 
 ## Twelve study views
 
