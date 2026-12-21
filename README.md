@@ -1,12 +1,26 @@
 # [NOVA A/L](https://github.com/gamithachathuranana6-sys/NOVA-AL)
 
-**Starlight Isle • Study planner for Sri Lankan A/L students • Windows x64 • Version 8.4**
+**Three Worlds · Skyline • Study planner for Sri Lankan A/L students • Windows x64 • Version 8.4**
 
-[**Download for Windows x64**](https://github.com/gamithachathuranana6-sys/NOVA-AL/releases/latest/download/NOVA_Living_Earth.exe) · [Alpine Lake video (44 seconds)](https://github.com/gamithachathuranana6-sys/NOVA-AL/releases/latest/download/NOVA_Living_Earth.mp4) · [Release notes and checksums](https://github.com/gamithachathuranana6-sys/NOVA-AL/releases/latest)
+[**Download for Windows x64**](https://github.com/gamithachathuranana6-sys/NOVA-AL/releases/latest/download/NOVA_Living_Earth.exe) · [Watch the Sinhala Short](https://youtube.com/shorts/QAQFP__MfxM) · [3D tour (MP4)](https://github.com/gamithachathuranana6-sys/NOVA-AL/releases/download/v8.4-skyline/NOVA_Skyline_Tour.mp4) · [Release notes and checksums](https://github.com/gamithachathuranana6-sys/NOVA-AL/releases/latest)
 
-![The first sunlight across the water in NOVA's Alpine Lake scene](sunrise.jpg)
+[![Aurelia at sunset in Skyline’s Level 6 preview, with twin towers, a bridge and a waterfront](https://github.com/user-attachments/assets/5753db93-0a1b-4c9f-b973-73d502d5c40a)](https://youtube.com/shorts/QAQFP__MfxM)
 
 Plan a week of Combined Maths, Physics and Chemistry. Start a focus session, record the paper you worked on and put missed questions back on your revision schedule. NOVA keeps this work on your device.
+
+## Three Worlds · Skyline
+
+Open **Worlds** to see what your study sessions have built. Each subject starts with a landmark. As you earn points, empty plots fill in and bridges connect the islands.
+
+| Subject | Island | What to look for |
+| --- | --- | --- |
+| Combined Maths | Aurelia | Twin towers, an observation wheel and a marina |
+| Physics | Kepler Point | A rocket, launch tower and solar arrays |
+| Chemistry | Verdant Bay | Glass research domes, a lighthouse and wind turbines |
+
+Earn one point for every five minutes of study recorded for a subject. Completed lessons and past papers add points too. A bridge lights up when both islands reach level one.
+
+Choose **Preview cities** to visit all three islands at level six without changing your records. Pick a subject, then try **Waterfront** for a closer look or **Cinema** for a slow orbit. Select **My progress** to return to your own map. The 3D view uses WebGL. Choose **Eco** to reduce graphics load.
 
 ## Starlight Isle
 
@@ -31,7 +45,7 @@ Get-FileHash .\NOVA_Living_Earth.exe -Algorithm SHA256
 
 ### Upgrading from Living Earth or an earlier build
 
-Save an encrypted backup with Vault files in the old version if available. Otherwise export JSON and keep the original attachments separately. Close the older app and launcher. Run the newly downloaded executable with the same Windows account, browser and profile. Check that the browser tab says **Starlight Isle**. Allow the first launch to finish updating the offline cache before closing it. Confirm your records and open an attachment. If the workspace looks empty, check the profile first. Keep the original backup.
+Save an encrypted backup with Vault files in the old version if available. Otherwise export JSON and keep the original attachments separately. Close the older app and launcher. Run the newly downloaded executable with the same Windows account, browser and profile. Check that the browser tab says **Three Worlds · Skyline**. Allow the first launch to finish updating the offline cache before closing it. Confirm your records and open an attachment. If the workspace looks empty, check the profile first. Keep the original backup.
 
 ## Twelve study views
 
@@ -43,6 +57,10 @@ Save an encrypted backup with Vault files in the old version if available. Other
 | Revisit hard questions | Mistake Book, Smart Revision, Resource Vault |
 
 ## A day on the lake
+
+![The first sunlight across the water in NOVA's Alpine Lake scene](sunrise.jpg)
+
+[Watch the Alpine Lake video (44 seconds)](https://github.com/gamithachathuranana6-sys/NOVA-AL/releases/latest/download/NOVA_Living_Earth.mp4)
 
 | Noon | Sunset | Night |
 | --- | --- | --- |
@@ -81,6 +99,6 @@ NOVA estimates daily sunrise and sunset from the date and selected city. A cache
 
 ## About this repository
 
-This repository distributes release information and artwork. The Windows build is provided through Releases. Development sources are maintained privately. The executable includes client code required to run the app. See [third-party notices](NOTICE.txt) for component credits.
+This repository distributes release information and artwork. The Windows build is provided through Releases. Development sources are maintained privately. The executable includes client code required to run the app. See [third-party notices](https://github.com/gamithachathuranana6-sys/NOVA-AL/releases/latest/download/NOTICE.txt) for component credits.
 
 For help, include the version, browser, Windows version and the steps you tried. Remove student names, marks, attachments and any private information before sharing screenshots or reports.
